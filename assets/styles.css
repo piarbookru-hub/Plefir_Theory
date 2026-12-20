@@ -215,6 +215,24 @@ a:focus-visible {
   font-weight: 700;
 }
 
+.breadcrumbs a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--warm);
+  text-underline-offset: 3px;
+}
+
+.breadcrumbs a:hover,
+.breadcrumbs a:focus-visible {
+  color: var(--accent);
+  text-decoration-color: var(--accent);
+}
+
+.breadcrumbs a[aria-current="page"] {
+  color: var(--warm);
+  text-decoration: none;
+}
+
 .hero h1 { margin-bottom: .2em; }
 
 .lead {
