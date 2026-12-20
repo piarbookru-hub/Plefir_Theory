@@ -709,6 +709,74 @@ a:focus-visible {
   outline-offset: 3px;
 }
 
+.cookie-banner {
+  position: fixed;
+  left: 1rem;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 40;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem 1rem;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1rem 1.15rem;
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  font-size: .92rem;
+}
+
+.cookie-banner[hidden] {
+  display: none;
+}
+
+.cookie-banner p {
+  margin: 0;
+  max-width: 62ch;
+  color: var(--muted);
+}
+
+.cookie-banner a {
+  color: var(--accent);
+}
+
+.cookie-accept {
+  appearance: none;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: var(--surface);
+  border-radius: 999px;
+  padding: .55rem 1.1rem;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cookie-accept:hover,
+.cookie-accept:focus-visible {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--surface);
+}
+
+@media (max-width: 600px) {
+  .cookie-banner {
+    left: .75rem;
+    right: .75rem;
+    bottom: .75rem;
+    padding: .9rem 1rem;
+  }
+
+  .cookie-banner p {
+    width: 100%;
+  }
+}
+
 /* Small screens */
 @media (max-width: 560px) {
   body { font-size: 16px; }
