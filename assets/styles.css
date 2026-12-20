@@ -295,6 +295,18 @@ a:focus-visible {
 }
 
 .card p { color: var(--muted); font-size: .95rem; }
+.card-meta {
+  margin: .1rem 0 .55rem;
+  color: var(--warm) !important;
+  font-size: .78rem !important;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+.card-annotation {
+  margin: 0 0 .9rem;
+  line-height: 1.55;
+}
 
 .card-status {
   margin-top: auto;
@@ -572,6 +584,18 @@ a:focus-visible {
 
 .article-status {
   margin-top: 1rem;
+}
+
+.article-summary {
+  margin: 1rem 0 1.2rem;
+  max-width: 75ch;
+  color: var(--muted);
+  font-size: 1.02rem;
+  line-height: 1.6;
+}
+
+.article-summary strong {
+  color: var(--ink);
 }
 
 .article-body img {
