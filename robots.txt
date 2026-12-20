@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /_research/
+Disallow: /_corpus/
+Disallow: /content/
+Disallow: /AGENTS.md
+Disallow: /WORKFLOW.md
+Disallow: /README.md
+Disallow: /glossary.md
+
+Sitemap: https://piarbook.ru/sitemap.xml
