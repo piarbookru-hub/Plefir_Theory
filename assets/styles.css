@@ -337,6 +337,92 @@ a:focus-visible {
   text-transform: uppercase;
 }
 
+.articles-section {
+  padding: 2.4rem 0 1rem;
+}
+
+.section-title {
+  margin: 0 0 .9rem;
+  font-size: clamp(1.5rem, 3vw, 1.9rem);
+}
+
+.articles-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.article-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas:
+    "title status"
+    "meta status"
+    "annotation status";
+  column-gap: 2rem;
+  align-items: center;
+}
+
+.article-card h3 {
+  grid-area: title;
+  margin: 0 0 .35rem;
+  padding-right: 0;
+  font-size: clamp(1.25rem, 2.2vw, 1.55rem);
+}
+
+.article-card .card-meta {
+  grid-area: meta;
+  margin: 0 0 .45rem;
+}
+
+.article-card .card-annotation {
+  grid-area: annotation;
+  margin: 0;
+  max-width: 78ch;
+}
+
+.article-card .card-status {
+  grid-area: status;
+  align-self: center;
+  margin: 0;
+  padding: .38rem .8rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.research-materials {
+  padding: 1.4rem 0 0;
+}
+
+.research-materials h2 {
+  margin: 0 0 .5rem;
+  font-size: clamp(1.3rem, 2.4vw, 1.6rem);
+}
+
+.research-materials p {
+  max-width: 80ch;
+  color: var(--muted);
+  font-size: .95rem;
+}
+
+@media (max-width: 640px) {
+  .article-card {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "title"
+      "meta"
+      "annotation"
+      "status";
+    row-gap: .45rem;
+  }
+
+  .article-card .card-status {
+    justify-self: start;
+  }
+}
+
 /* Sources */
 .sources {
   padding: 1.6rem 0 3rem;

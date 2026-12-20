@@ -1,0 +1,16 @@
+[
+  {
+    "id": "vozniknovenie-vselennoy-i-evolyuciya-zvezd",
+    "order": 1,
+    "date": "2026-12-20",
+    "version": "v0.1",
+    "title_ru": "Возникновение Вселенной, Первая звезда и эволюция звёзд: рабочая гипотеза",
+    "title_en": "Origin of the Universe, the First Star, and Stellar Evolution: A Working Hypothesis",
+    "annotation_ru": "Изложение рабочей гипотезы о возникновении 4-мерной Вселенной из флуктуации в 0-мерной среде, рождении Первой звезды и росте звёзд по спектральным классам M → O.",
+    "annotation_en": "An outline of the working hypothesis on the origin of the four-dimensional Universe from a fluctuation in a zero-dimensional medium, the birth of the First Star, and stellar growth through spectral classes M → O.",
+    "url_ru": "vozniknovenie-vselennoy-i-evolyuciya-zvezd.html",
+    "url_en": "origin-of-the-universe-and-stellar-evolution.html",
+    "status_ru": "Опубликовано",
+    "status_en": "Published"
+  }
+]
