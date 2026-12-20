@@ -547,6 +547,19 @@ a:focus-visible {
   font-size: .86rem;
 }
 
+.article-body table.lab-table {
+  min-width: 760px;
+}
+
+.article-body tr:target {
+  background: var(--accent-soft);
+}
+
+.formula {
+  font-family: Georgia, "Times New Roman", serif;
+  white-space: nowrap;
+}
+
 .article-header {
   margin-bottom: 1.8rem;
   padding-bottom: 1.4rem;
