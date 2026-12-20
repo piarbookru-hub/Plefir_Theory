@@ -152,6 +152,54 @@ a:focus-visible {
   font-weight: 600;
 }
 
+.header-right {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: .6rem 1rem;
+  flex-wrap: wrap;
+}
+
+.site-menu {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .2rem .85rem;
+}
+
+.site-menu a {
+  color: var(--ink);
+  text-decoration: none;
+  font-size: .84rem;
+  padding: .2rem 0;
+  border-bottom: 1px solid transparent;
+}
+
+.site-menu a:hover,
+.site-menu a:focus-visible {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+@media (max-width: 760px) {
+  .header-inner {
+    flex-wrap: wrap;
+  }
+
+  .header-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .site-menu {
+    gap: .2rem .7rem;
+  }
+
+  .site-menu a {
+    font-size: .8rem;
+  }
+}
+
 /* Hero */
 .hero {
   padding: clamp(2.8rem, 7vw, 5.2rem) 0 clamp(2rem, 4vw, 3rem);
