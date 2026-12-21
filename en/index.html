@@ -93,13 +93,18 @@
 </div>
     </section>
 
-        <section class="wrap articles-section" aria-label="Scientific articles">
+        <section class="wrap articles-section" id="articles" aria-label="Scientific articles">
       <h2 class="section-title">Scientific articles</h2>
+      <nav class="tag-nav" aria-label="Research areas">
+        <a class="tag-link is-active" href="./#articles" data-tag="all" aria-current="true">All</a>
+        <a class="tag-link" href="?tag=teoriya-plefira#articles" data-tag="teoriya-plefira">Plefir Theory</a>
+      </nav>
       <div class="articles-list">
-        <article class="card article-card" id="article">
+        <article class="card article-card" id="article" data-tags="teoriya-plefira">
           <h3><a href="origin-of-the-universe-and-stellar-evolution.html">Origin of the Universe, the First Star, and Stellar Evolution: A Working Hypothesis</a></h3>
           <p class="card-meta">01 · Scientific article · v0.1 · 20.12.2026</p>
           <p class="card-annotation">An outline of the working hypothesis on the origin of the four-dimensional Universe from a fluctuation in a zero-dimensional medium, the birth of the First Star, and stellar growth through spectral classes M → O.</p>
+          <p class="card-tags"><a class="tag-chip" href="?tag=teoriya-plefira#articles">Plefir Theory</a></p>
           <p class="card-status">Published</p>
         </article>
       </div>
@@ -152,5 +157,6 @@
     <button type="button" class="cookie-accept" data-cookie-accept>Accept</button>
   </div>
   <script src="../assets/cookie-consent.js"></script>
+  <script src="../assets/articles-tag-filter.js"></script>
 </body>
 </html>

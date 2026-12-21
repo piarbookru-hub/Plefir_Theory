@@ -93,13 +93,18 @@
 </div>
     </section>
 
-        <section class="wrap articles-section" aria-label="Научные статьи">
+        <section class="wrap articles-section" id="articles" aria-label="Научные статьи">
       <h2 class="section-title">Научные статьи</h2>
+      <nav class="tag-nav" aria-label="Направления исследований">
+        <a class="tag-link is-active" href="./#articles" data-tag="all" aria-current="true">Все</a>
+        <a class="tag-link" href="?tag=teoriya-plefira#articles" data-tag="teoriya-plefira">Теория Плэфира</a>
+      </nav>
       <div class="articles-list">
-        <article class="card article-card" id="article">
+        <article class="card article-card" id="article" data-tags="teoriya-plefira">
           <h3><a href="vozniknovenie-vselennoy-i-evolyuciya-zvezd.html">Возникновение Вселенной, Первая звезда и эволюция звёзд: рабочая гипотеза</a></h3>
           <p class="card-meta">01 · Научная статья · v0.1 · 20.12.2026</p>
           <p class="card-annotation">Изложение рабочей гипотезы о возникновении 4-мерной Вселенной из флуктуации в 0-мерной среде, рождении Первой звезды и росте звёзд по спектральным классам M → O.</p>
+          <p class="card-tags"><a class="tag-chip" href="?tag=teoriya-plefira#articles">Теория Плэфира</a></p>
           <p class="card-status">Опубликовано</p>
         </article>
       </div>
@@ -152,5 +157,6 @@
     <button type="button" class="cookie-accept" data-cookie-accept>Принять</button>
   </div>
   <script src="../assets/cookie-consent.js"></script>
+  <script src="../assets/articles-tag-filter.js"></script>
 </body>
 </html>

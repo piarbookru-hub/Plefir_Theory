@@ -1,0 +1,15 @@
+[
+  {
+    "id": "teoriya-plefira",
+    "label_ru": "Теория Плэфира",
+    "label_en": "Plefir Theory",
+    "order": 1
+  },
+  {
+    "id": "paradoksy",
+    "label_ru": "Парадоксы",
+    "label_en": "Paradoxes",
+    "order": 2,
+    "planned": true
+  }
+]
