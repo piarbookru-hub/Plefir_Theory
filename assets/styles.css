@@ -477,6 +477,28 @@ a:focus-visible {
   font-size: .95rem;
 }
 
+.notebook-cta {
+  margin-top: 1rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: .55rem 1.1rem;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--surface);
+  font-weight: 600;
+  text-decoration: none;
+  transition: background .15s ease, color .15s ease, border-color .15s ease;
+}
+
+.btn:hover,
+.btn:focus-visible {
+  background: var(--accent-soft);
+  color: var(--ink);
+}
+
 @media (max-width: 640px) {
   .article-card {
     grid-template-columns: 1fr;

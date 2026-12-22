@@ -7,6 +7,10 @@
 - [Корпус записей тега «Теория Плэфира» (RU)](livejournal-plefir.ru.md)
 - [LiveJournal corpus: entries tagged “Plefir Theory” (EN)](livejournal-plefir.en.md)
 
+## Внешние научные источники
+
+- [Реликтовое излучение: источники и выписки](reliktovoe-izluchenie.md) — ESA/Planck, NASA WMAP и COBE; выписки и внутренние ссылки проекта.
+
 ## Основные работы
 
 | Дата | Работа | Ссылка |

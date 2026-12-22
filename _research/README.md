@@ -14,6 +14,7 @@
 - `registry.md` — реестр записей P/H/Q/D.
 - `questions.md` — открытые вопросы.
 - `decision-log.md` — журнал решений.
+- `notebook.md` — оглавление записной книжки; записи — в отдельных файлах `notebook1.md`, `notebook2.md`, …
 - `status-template.md` — шаблон статуса публикуемой страницы.
 - `sessions/` — протоколы сессий.
 - `topics/` — карточки тем.
