@@ -166,21 +166,33 @@ a:focus-visible {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: .2rem .85rem;
+  gap: .4rem;
 }
 
 .site-menu a {
+  display: inline-flex;
+  align-items: center;
+  padding: .32rem .78rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
   color: var(--ink);
+  font-size: .82rem;
+  font-weight: 600;
+  line-height: 1.2;
   text-decoration: none;
-  font-size: .84rem;
-  padding: .2rem 0;
-  border-bottom: 1px solid transparent;
 }
 
 .site-menu a:hover,
 .site-menu a:focus-visible {
-  color: var(--accent);
   border-color: var(--accent);
+  color: var(--accent);
+}
+
+.site-menu a[aria-current="page"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--surface);
 }
 
 @media (max-width: 760px) {
@@ -194,7 +206,7 @@ a:focus-visible {
   }
 
   .site-menu {
-    gap: .2rem .7rem;
+    gap: .4rem;
   }
 
   .site-menu a {
