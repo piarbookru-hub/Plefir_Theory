@@ -58,6 +58,8 @@
 
 | 22.12.2026 | Опубликован раздел «Записная книжка»: созданы парные страницы `ru/zapisnaya-knizhka/index.html` и `en/notebook/index.html` со всеми сохранёнными записями notebook1–notebook2; под блоком «Рабочие материалы» на главных RU/EN добавлена кнопка «Записная книжка» / «Notebook»; в контакты RU/EN добавлен GitHub; обновлены `sitemap.xml`, `PROJECT-STATE.md` | Распоряжение автора | Принято | `ru/zapisnaya-knizhka/index.html`, `en/notebook/index.html`, `ru/index.html`, `en/index.html`, `ru/kontakty.html`, `en/contacts.html`, `assets/styles.css`, `sitemap.xml` |
 
+| 22.12.2026 | Раздел «Записная книжка» перестроен: индекс — горизонтальные карточки без нумерации, свежие записи вверху; для каждой записи созданы отдельные страницы RU/EN со ссылками на ID (P-019, H-019, Q-039 и др.); обновлены стили, sitemap, страницы лаборатории (v0.27) и PROJECT-STATE | Распоряжение автора | Принято | `ru/zapisnaya-knizhka/`, `en/notebook/`, `assets/styles.css`, `sitemap.xml`, `_research/tools/build_lab.py` |
+
 ## Как вести журнал
 
 - Новые записи добавляются в конец таблицы.

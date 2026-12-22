@@ -355,7 +355,7 @@ def lab_ld(name, canonical, desc, page_type="WebPage"):
         "url": canonical,
         "description": desc,
         "inLanguage": "ru",
-        "dateModified": "2026-12-21",
+        "dateModified": "2026-12-22",
         "creativeWorkStatus": "Рабочие материалы",
         "isPartOf": {"@type": "WebSite", "name": "Plefir Theory", "url": BASE + "/"},
     }
@@ -386,8 +386,8 @@ def build_lab_pages():
         <h2>Документы лаборатории</h2>
         <ul class="library-list">
           <li class="library-item">
-            <h3><a href="tekushchaya-model.html">Текущая рабочая модель — v0.17</a></h3>
-            <p class="library-annotation">Снимок рабочей версии от 20.12.2026: начала, рост и устойчивость, возврат излучения, геометрия, каскад миров и что пока не решено.</p>
+            <h3><a href="tekushchaya-model.html">Текущая рабочая модель — v0.27</a></h3>
+            <p class="library-annotation">Снимок рабочей версии от 22.12.2026: начала, рост и устойчивость, возврат излучения, геометрия, каскад миров и что пока не решено.</p>
             <p class="library-links"><a href="tekushchaya-model.html">Открыть документ</a></p>
           </li>
           <li class="library-item">
@@ -405,7 +405,7 @@ def build_lab_pages():
         <p class="library-callout">Английская версия раздела доступна: <a href="../../en/lab/index.html">Lab</a>. Материалы лаборатории — рабочие заметки; они не проходили научное рецензирование и не являются общепризнанной научной теорией.</p>''' + related_block()
 
     hub_meta = [
-        '<strong>Статус:</strong> рабочие материалы (рабочая гипотеза) · <strong>Версия:</strong> v0.17 · <strong>Дата:</strong> 21.12.2026',
+        '<strong>Статус:</strong> рабочие материалы (рабочая гипотеза) · <strong>Версия:</strong> v0.27 · <strong>Дата:</strong> 22.12.2026',
         '<strong>Раздел:</strong> Лаборатория · <strong>Документы:</strong> текущая модель, реестр записей, открытые вопросы',
         '<strong>Кратко:</strong> рабочие документы исследования со статусами, версиями и перекрёстными ссылками.',
     ]
@@ -428,14 +428,14 @@ def build_lab_pages():
     cm_h1, cm_lines = read_doc("_research/current-model.md")
     cm_body = md_to_html(cm_lines) + "\n\n" + related_block()
     cm_url = BASE + "/ru/laboratoriya/tekushchaya-model.html"
-    cm_desc = "Рабочие материалы Plefir Theory: снимок текущей рабочей модели v0.17 (20.12.2026) — положения, статусы и история версий. Не научная статья."
+    cm_desc = "Рабочие материалы Plefir Theory: снимок текущей рабочей модели v0.27 (22.12.2026) — положения, статусы и история версий. Не научная статья."
     cm_meta = [
-        '<strong>Статус:</strong> рабочие материалы (рабочая гипотеза) · <strong>Версия:</strong> v0.17 · <strong>Дата:</strong> 21.12.2026',
-        '<strong>Раздел:</strong> Лаборатория · <strong>Документ:</strong> Текущая рабочая модель · <strong>Снимок:</strong> 20.12.2026',
+        '<strong>Статус:</strong> рабочие материалы (рабочая гипотеза) · <strong>Версия:</strong> v0.27 · <strong>Дата:</strong> 22.12.2026',
+        '<strong>Раздел:</strong> Лаборатория · <strong>Документ:</strong> Текущая рабочая модель · <strong>Снимок:</strong> 22.12.2026',
         '<strong>Кратко:</strong> сводка положений, включённых в рабочую версию; не научная статья и не согласованный материал автора.',
     ]
     cm_html = page_html(
-        "Текущая рабочая модель — v0.17 — Лаборатория — Plefir Theory",
+        "Текущая рабочая модель — v0.27 — Лаборатория — Plefir Theory",
         cm_desc,
         cm_url,
         cm_h1,
@@ -443,7 +443,7 @@ def build_lab_pages():
         cm_meta,
         "Рабочие материалы (рабочая гипотеза). Статус «принято в рабочую версию» означает включённость в текущую сборку, а не доказанность.",
         cm_body,
-        lab_ld("Текущая рабочая модель — v0.17", cm_url, cm_desc),
+        lab_ld("Текущая рабочая модель — v0.27", cm_url, cm_desc),
         active="tekushchaya-model.html",
     )
     (out / "tekushchaya-model.html").write_text(cm_html, encoding="utf-8")
@@ -453,7 +453,7 @@ def build_lab_pages():
     reg_url = BASE + "/ru/laboratoriya/reestr.html"
     reg_desc = f"Реестр записей Plefir Theory: {len(reg_ids)} записей P/H/Q/D — понятия, гипотезы, вопросы и решения со статусами и ссылками. Рабочие материалы."
     reg_meta = [
-        '<strong>Статус:</strong> рабочие материалы (рабочая гипотеза) · <strong>Версия:</strong> снимок · <strong>Дата:</strong> 21.12.2026',
+        '<strong>Статус:</strong> рабочие материалы (рабочая гипотеза) · <strong>Версия:</strong> снимок · <strong>Дата:</strong> 22.12.2026',
         f'<strong>Раздел:</strong> Лаборатория · <strong>Реестр записей:</strong> {len(reg_ids)} (P — {reg_counts["P"]}, H — {reg_counts["H"]}, Q — {reg_counts["Q"]}, D — {reg_counts["D"]})',
         '<strong>Кратко:</strong> единый реестр понятий, гипотез, вопросов и решений со статусами и ссылками на документы.',
     ]
@@ -476,7 +476,7 @@ def build_lab_pages():
     q_url = BASE + "/ru/laboratoriya/voprosy.html"
     q_desc = f"Открытые вопросы Plefir Theory: {len(q_ids)} вопросов по ядру парадигмы, согласованию корпуса и эмпирическим проверкам. Рабочие материалы."
     q_meta = [
-        '<strong>Статус:</strong> рабочие материалы (рабочая гипотеза) · <strong>Версия:</strong> снимок · <strong>Дата:</strong> 21.12.2026',
+        '<strong>Статус:</strong> рабочие материалы (рабочая гипотеза) · <strong>Версия:</strong> снимок · <strong>Дата:</strong> 22.12.2026',
         f'<strong>Раздел:</strong> Лаборатория · <strong>Вопросов в таблицах:</strong> {len(q_ids)}',
         '<strong>Кратко:</strong> открытые и отложенные вопросы исследования: что зависит от ответа, возможные подходы и связанные записи.',
     ]
