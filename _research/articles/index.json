@@ -15,5 +15,22 @@
     "tags": [
       "teoriya-plefira"
     ]
+  },
+  {
+    "id": "otpochkovanie-planet-zvezdoy",
+    "order": 2,
+    "date": "2026-12-24",
+    "version": "v0.1",
+    "title_ru": "Отпочковывание планет звездой: механизм, заряд и гравитация",
+    "title_en": "Budding of Planets by a Star: Mechanism, Charge, and Gravity",
+    "annotation_ru": "Рабочая гипотеза о механизме отпочковывания планет звездой: плазмоид, электрические заряды, синтез тяжёлых элементов, давление на оболочку и выброс планеты на орбиту.",
+    "annotation_en": "A working hypothesis on the mechanism of planet budding by a star: plasmoid, electric charges, synthesis of heavy elements, pressure on the shell, and ejection of the planet into orbit.",
+    "url_ru": "otpochkovanie-planet-zvezdoy.html",
+    "url_en": "budding-of-planets-by-a-star.html",
+    "status_ru": "Опубликовано",
+    "status_en": "Published",
+    "tags": [
+      "teoriya-plefira"
+    ]
   }
 ]
