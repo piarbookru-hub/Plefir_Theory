@@ -32,5 +32,22 @@
     "tags": [
       "teoriya-plefira"
     ]
+  },
+  {
+    "id": "evolyuciya-zvezdnoy-sistemy",
+    "order": 3,
+    "date": "2026-12-25",
+    "version": "v0.1",
+    "title_ru": "Эволюция звёздной системы: краткая схема",
+    "title_en": "Evolution of a Stellar System: A Brief Outline",
+    "annotation_ru": "Рабочая гипотеза об эволюции звёздной системы по аналогии с Солнечной: рождение планет, смена орбит, пояс жизни, переход планеты в звезду и пример Солнца.",
+    "annotation_en": "A working hypothesis on the evolution of a stellar system by analogy with the Solar System: the birth of planets, changing orbits, the life zone, the transition of a planet into a star, and the example of the Sun.",
+    "url_ru": "evolyuciya-zvezdnoy-sistemy.html",
+    "url_en": "evolution-of-a-stellar-system.html",
+    "status_ru": "Опубликовано",
+    "status_en": "Published",
+    "tags": [
+      "teoriya-plefira"
+    ]
   }
 ]
