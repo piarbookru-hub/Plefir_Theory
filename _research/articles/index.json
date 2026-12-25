@@ -66,5 +66,22 @@
     "tags": [
       "teoriya-plefira"
     ]
+  },
+  {
+    "id": "evolyuciya-organiki",
+    "order": 5,
+    "date": "2026-12-25",
+    "version": "v0.1",
+    "title_ru": "Эволюция органики: пояс жизни, ИИ и постбиологическая архитектура",
+    "title_en": "Evolution of Organic Life: The Life Zone, AI, and Postbiological Architecture",
+    "annotation_ru": "Рабочая гипотеза об эволюции органики: органические негэнтропийные системы, пояс жизни, сохранение органического семенного материала ИИ и ранние гипотезы о постбиологической архитектуре.",
+    "annotation_en": "A working hypothesis on the evolution of organic life: organic negentropic systems, the life zone, AI's preservation of organic seed material, and early hypotheses about postbiological architecture.",
+    "url_ru": "evolyuciya-organiki.html",
+    "url_en": "evolution-of-organic-life.html",
+    "status_ru": "Опубликовано",
+    "status_en": "Published",
+    "tags": [
+      "teoriya-plefira"
+    ]
   }
 ]
