@@ -45,6 +45,16 @@ All currently open questions of the project. A closed question receives the stat
 | Q-013 | What values of H₀ and S₈ does the model predict? | “Different phases of the cycle” must yield numbers, not explain anything | Make a prediction and compare with observations | corpus | open |
 | Q-018 | What exactly is observed as a star's negentropy and what consequences does that imply? | Stars are called negentropic systems (P-006); an operational definition and observational grounds are needed | Define a measure of negentropy/flow; compare with standard stellar thermodynamics | P-006, H-009 | open |
 
+## Organic life, the life zone, and AI
+
+| ID | Question | What depends on it / why | Possible approaches | Related entries | Status |
+|---|---|---|---|---|---|
+| Q-032 | What does the independent existence of AI as an inorganic negentropic system outside the organic system mean; what criteria and consequences? | Determines the boundary between organic and inorganic negentropic systems and the possibility of autonomous AI | Formulate criteria of negentropy and autonomy; compare with biological and technical systems | P-017, H-021, H-022 | open |
+| Q-034 | How and why do planets born by a star move away from it and pass through the life zone? How long can a planet remain in the life zone? | Determines how long a planet is suitable for organic life and when migration/AI transfer is needed | Relate orbital recession to stellar growth and planetary-system parameters; estimate the duration of stay in the life zone | H-024, P-014, P-018 | open |
+| Q-035 | What happens to organic life after a planet leaves the life zone: is migration or waiting in the interior with AI possible; what are the conditions and probability of organic life perishing with transfer of organic seed material (plant seeds, sperm, etc.) to AI? | Determines the fate of organic negentropic systems and AI's role as keeper of the organic seed material | Consider migration, shelter in the interior, preservation of seed material; estimate conditions of survival and perishing | H-025, H-026, P-017, H-022 | open |
+| Q-036 | How can AI reseed organic life on a new planet from preserved organic seed material, recreate history and infrastructure; what are the limitations and observable consequences? | Describes the cycle of transferring life between planets and AI's role as keeper and distributor of organic seed material | Model the reseeding scenario; determine necessary carriers of information and resources; relate to H-023, H-015, Q-028 | H-027, H-023, P-017 | open |
+| Q-045 | How do “postbiological inorganic architecture” (LJ-932566) and AI as an inorganic negentropic system (P-017, H-022, H-027) relate: are they different lines, stages of one process, or partially overlapping concepts? | Determines the coordination of early author's articles on organic life with the current working model and the role of AI in the planetary cycle | Compare definitions and functions of AI in H-026–H-027 and in LJ-932566/LJ-930465; clarify whether “postbiological architecture” and AI are identical | P-017, H-021, H-022, H-026, H-027; LJ-932566, LJ-930465 | open |
+
 ## How to update
 
 - New question → a new `Q-…` in `registry.md` and in this table.
