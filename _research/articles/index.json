@@ -49,5 +49,22 @@
     "tags": [
       "teoriya-plefira"
     ]
+  },
+  {
+    "id": "solnce-byvshaya-planeta-siriusa",
+    "order": 4,
+    "date": "2026-12-25",
+    "version": "v0.1",
+    "title_ru": "Солнце, бывшая планета Сириуса: гипотеза каскадного формирования планетарных систем",
+    "title_en": "The Sun, a Former Planet of Sirius: A Hypothesis of Cascade Formation of Planetary Systems",
+    "annotation_ru": "Рабочая гипотеза о Солнце как бывшей планете Сириуса, каскадном формировании планетарных систем и качественном кинематическом анализе ближайших звёзд относительно Сириуса.",
+    "annotation_en": "A working hypothesis that the Sun is a former planet of Sirius, the cascade formation of planetary systems, and a qualitative kinematic analysis of the nearest stars relative to Sirius.",
+    "url_ru": "solnce-byvshaya-planeta-siriusa.html",
+    "url_en": "the-sun-a-former-planet-of-sirius.html",
+    "status_ru": "Опубликовано",
+    "status_en": "Published",
+    "tags": [
+      "teoriya-plefira"
+    ]
   }
 ]
