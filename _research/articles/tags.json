@@ -17,5 +17,11 @@
     "label_ru": "ИИ",
     "label_en": "AI",
     "order": 3
+  },
+  {
+    "id": "notes",
+    "label_ru": "Заметки",
+    "label_en": "Notes",
+    "order": 4
   }
 ]
