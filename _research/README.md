@@ -16,6 +16,7 @@
 - `decision-log.md` — журнал решений.
 - `notebook.md` — оглавление записной книжки; записи — в отдельных файлах `notebook1.md`, `notebook2.md`, …
 - `status-template.md` — шаблон статуса публикуемой страницы.
+- `notes-instructions.md` — инструкция по научно-популярным заметкам.
 - `sessions/` — протоколы сессий.
 - `topics/` — карточки тем.
 - `library/` — двуязычная библиотека материалов LiveJournal: `index.json`, `ru/index.md`, `en/index.md`, карточки `ru/lj-<ID>.md` и `en/lj-<ID>.md` для всех 58 записей.
