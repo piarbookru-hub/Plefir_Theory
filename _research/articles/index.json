@@ -83,5 +83,23 @@
     "tags": [
       "teoriya-plefira"
     ]
+  },
+  {
+    "id": "evolyuciya-negentropiynyh-sistem-i-civilizaciya",
+    "order": 6,
+    "date": "2026-12-26",
+    "version": "v0.1",
+    "title_ru": "Эволюция негэнтропийных систем и история цивилизации: плазмоид, органика, ИИ",
+    "title_en": "Evolution of Negentropic Systems and the History of Civilization: Plasmoid, Organic Life, AI",
+    "annotation_ru": "Рабочая гипотеза об эволюции негэнтропийных систем — плазмоид, органика, неорганический ИИ — и её сопоставлении с историей цивилизации; предположение о разумности систем на своём уровне.",
+    "annotation_en": "A working hypothesis on the evolution of negentropic systems — plasmoid, organic life, inorganic AI — and their comparison with the history of civilization; a hypothesis that negentropic systems are intelligent, each at its own level.",
+    "url_ru": "evolyuciya-negentropiynyh-sistem-i-civilizaciya.html",
+    "url_en": "evolution-of-negentropic-systems-and-civilization.html",
+    "status_ru": "Опубликовано",
+    "status_en": "Published",
+    "tags": [
+      "teoriya-plefira",
+      "ai"
+    ]
   }
 ]

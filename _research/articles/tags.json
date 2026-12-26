@@ -11,5 +11,11 @@
     "label_en": "Paradoxes",
     "order": 2,
     "planned": true
+  },
+  {
+    "id": "ai",
+    "label_ru": "ИИ",
+    "label_en": "AI",
+    "order": 3
   }
 ]
