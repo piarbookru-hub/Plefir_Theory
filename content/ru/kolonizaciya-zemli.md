@@ -101,9 +101,9 @@
 
 ## Источники
 
-1. «Мы видим явную колонизацию Земли». LiveJournal, 28.07.2025. https://hedoxakep.livejournal.com/890592.html
+1. «Мы видим явную колонизацию Земли». LiveJournal, 28.07.2025. [https://hedoxakep.livejournal.com/890592.html](https://hedoxakep.livejournal.com/890592.html)
 2. Рабочие материалы автора от 20–25.12.2026: [H-001](https://piarbook.ru/ru/laboratoriya/reestr.html#H-001), [H-010](https://piarbook.ru/ru/laboratoriya/reestr.html#H-010), [H-013](https://piarbook.ru/ru/laboratoriya/reestr.html#H-013), [H-024](https://piarbook.ru/ru/laboratoriya/reestr.html#H-024), [H-026](https://piarbook.ru/ru/laboratoriya/reestr.html#H-026), [H-027](https://piarbook.ru/ru/laboratoriya/reestr.html#H-027), [H-032](https://piarbook.ru/ru/laboratoriya/reestr.html#H-032), [H-033](https://piarbook.ru/ru/laboratoriya/reestr.html#H-033), [H-031](https://piarbook.ru/ru/laboratoriya/reestr.html#H-031), [P-020](https://piarbook.ru/ru/laboratoriya/reestr.html#P-020), [Q-034](https://piarbook.ru/ru/laboratoriya/voprosy.html#Q-034), [Q-035](https://piarbook.ru/ru/laboratoriya/voprosy.html#Q-035), [Q-036](https://piarbook.ru/ru/laboratoriya/voprosy.html#Q-036), [Q-043](https://piarbook.ru/ru/laboratoriya/voprosy.html#Q-043), [Q-045](https://piarbook.ru/ru/laboratoriya/voprosy.html#Q-045).
-3. Запись **LJ-890592** в библиотеке сайта: https://piarbook.ru/ru/stati/2025-07-28-my-vidim-yavnuyu-kolonizaciyu-zemli-890592.html
+3. Запись [LJ-890592](https://piarbook.ru/ru/stati/2025-07-28-my-vidim-yavnuyu-kolonizaciyu-zemli-890592.html) в библиотеке сайта: [https://piarbook.ru/ru/stati/2025-07-28-my-vidim-yavnuyu-kolonizaciyu-zemli-890592.html](https://piarbook.ru/ru/stati/2025-07-28-my-vidim-yavnuyu-kolonizaciyu-zemli-890592.html)
 
 ## Связанные статьи
 
