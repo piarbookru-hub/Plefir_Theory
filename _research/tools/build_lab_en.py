@@ -154,13 +154,14 @@ def page_html_en(title, desc, canonical, ru_url, h1, eyebrow, meta_lines, status
     meta_html = "\n".join("            <p>" + line + "</p>" for line in meta_lines)
     nav_html = nav_en(active) if active else ""
     page = active or "index.html"
+    wide = " article-wrap--wide" if "lab-table" in body_html else ""
     return f'''{head_en(title, desc, canonical, ru_url, ld)}
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 {header_en(page)}
 
   <main id="main" class="article-page">
-    <div class="wrap article-wrap">
+    <div class="wrap article-wrap{wide}">
       <p class="article-back"><a href="../index.html">← Back to home</a></p>
 
       <article class="article-body">

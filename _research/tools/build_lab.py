@@ -118,6 +118,13 @@ def parse_table(lines, i):
         i += 1
     if not rows:
         return "", i
+    labels = [re.sub(r"[*`]", "", cell).strip() for cell in rows[0]]
+    kind = ""
+    if labels and labels[0] == "ID":
+        if len(labels) == 7:
+            kind = " lab-table--registry"
+        elif len(labels) == 6:
+            kind = " lab-table--questions"
     head = "".join(f"<th>{inline_md(cell)}</th>" for cell in rows[0])
     body = ""
     for row in rows[1:]:
@@ -125,10 +132,11 @@ def parse_table(lines, i):
         tds = []
         for idx, cell in enumerate(row):
             link = not (idx == 0 and rid)
-            tds.append(f"<td>{inline_md(cell, link_ids=link)}</td>")
+            label = esc(labels[idx]) if idx < len(labels) else ""
+            tds.append(f'<td data-label="{label}">{inline_md(cell, link_ids=link)}</td>')
         attrs = f' id="{rid}"' if rid else ""
         body += f"<tr{attrs}>" + "".join(tds) + "</tr>"
-    return f'<div class="table-wrap"><table class="lab-table"><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>', i
+    return f'<div class="table-wrap lab-table-wrap"><table class="lab-table{kind}"><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>', i
 
 
 def parse_list(lines, i):
@@ -313,13 +321,14 @@ def lab_nav(active=None):
 def page_html(title, desc, canonical, h1, eyebrow, meta_lines, status_text, body_html, ld, active=None):
     meta_html = "\n".join("            <p>" + line + "</p>" for line in meta_lines)
     nav_html = lab_nav(active) if active else ""
+    wide = " article-wrap--wide" if "lab-table" in body_html else ""
     return f'''{head_html(title, desc, canonical, ld)}
 <body>
   <a class="skip-link" href="#main">К содержанию</a>
 {lab_header()}
 
   <main id="main" class="article-page">
-    <div class="wrap article-wrap">
+    <div class="wrap article-wrap{wide}">
       <p class="article-back"><a href="../index.html">← На главную</a></p>
 
       <article class="article-body">
