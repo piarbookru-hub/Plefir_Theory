@@ -135,5 +135,22 @@
     "tags": [
       "teoriya-plefira"
     ]
+  },
+  {
+    "id": "esli-zvezdy-rastut-vzglyad-so-storony",
+    "order": 9,
+    "date": "2026-12-28",
+    "version": "v0.1",
+    "title_ru": "Если звёзды растут: взгляд на небо со стороны",
+    "title_en": "If Stars Grow: A View of the Sky from Outside",
+    "annotation_ru": "Научно-популярный взгляд со стороны на гипотезу роста звёзд от класса M к O: материя — не источник, а следствие эволюции; наблюдаемые факты и аргументы жизнеспособности гипотезы.",
+    "annotation_en": "A popular-science outside view of the hypothesis that stars grow from class M to O: matter is not the source but a consequence of evolution; observed facts and arguments for the viability of the hypothesis.",
+    "url_ru": "esli-zvezdy-rastut-vzglyad-so-storony.html",
+    "url_en": "if-stars-grow-a-view-from-outside.html",
+    "status_ru": "Опубликовано",
+    "status_en": "Published",
+    "tags": [
+      "teoriya-plefira"
+    ]
   }
 ]
