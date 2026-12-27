@@ -118,5 +118,22 @@
     "tags": [
       "teoriya-plefira"
     ]
+  },
+  {
+    "id": "mnogopokolennye-zvezdnye-semi",
+    "order": 8,
+    "date": "2026-12-27",
+    "version": "v0.1",
+    "title_ru": "Многопоколенные звёздные семьи: рост звёзд по классам и поколения планет-звёзд",
+    "title_en": "Multigenerational Stellar Families: Stellar Growth by Class and Generations of Planet-Stars",
+    "annotation_ru": "Рабочая гипотеза о многопоколенных звёздных семьях: звёзды растут от класса к классу M → O, их планеты со временем становятся звёздами; уточнены уход планеты из системы, критерий «планета → звезда», «возраст» звезды как её класс и конец звезды.",
+    "annotation_en": "A working hypothesis of multigenerational stellar families: stars grow from class to class M → O and their planets in time become stars; the departure of a planet from a system, the “planet → star” criterion, the “age” of a star as its class and the end of a star are clarified.",
+    "url_ru": "mnogopokolennye-zvezdnye-semi.html",
+    "url_en": "multigenerational-stellar-families.html",
+    "status_ru": "Опубликовано",
+    "status_en": "Published",
+    "tags": [
+      "teoriya-plefira"
+    ]
   }
 ]
