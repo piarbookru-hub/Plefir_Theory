@@ -20,7 +20,7 @@
 - `AGENTS.md`, `WORKFLOW.md`, `glossary.md` — правила, процесс исследования и терминология.
 - `_research/current-model.md` — снимок рабочей модели; `registry.md` — реестр P/H/Q/D; `questions.md` — открытые вопросы; `decision-log.md` — журнал решений; `sessions/`, `topics/`, `archive/` — протоколы, карточки тем и отклонённое.
 - `_research/notebook.md` — оглавление записной книжки проекта; записи — в отдельных файлах `notebook1.md`, `notebook2.md`, …
-- `_research/library/index.json` и `_research/library/{ru,en}/lj-<ID>.md` — 58 карточек библиотеки LiveJournal; `_research/articles/index.json` — реестр научных статей.
+- `_research/library/index.json` и `_research/library/{ru,en}/lj-<ID>.md` — 99 карточек библиотеки LiveJournal (58 + 41); `_research/articles/index.json` — реестр научных статей.
 - `_research/lab/en/` — английские исходники документов лаборатории.
 - `_research/tools/` — генераторы `build_library.py`, `build_lab.py`, `build_lab_en.py` и проверка `check_site.py`; инструкция — в `_research/tools/README.md`.
 - `content/ru/`, `content/en/` — исходники статей; `ru/`, `en/`, `assets/` — публикуемые страницы и общие ресурсы.

@@ -546,7 +546,7 @@ def index_page_html(lang, parsed, sorted_items):
         meta_html = f'''            <p><strong>Статус:</strong> рабочие заметки (не материал автора) · <strong>Версия:</strong> v0.1 · <strong>Дата:</strong> 21.12.2026</p>
             <p><strong>Раздел:</strong> Библиотека материалов LiveJournal · <strong>Карточек:</strong> {count} (RU + EN)</p>
             <p><strong>Кратко:</strong> карточки записей LiveJournal с краткими содержаниями, связями с рабочей моделью и хронологией этапов.</p>'''
-        intro = f'''        <p>В библиотеке собраны {count} карточек записей LiveJournal по тегу «Теория Плэфира». Это <strong>рабочие заметки</strong>: краткие содержания, ключевые тезисы, термины, связи с рабочей моделью и открытые вопросы. Карточки расположены в хронологическом порядке — от ранних записей к поздним, чтобы был виден ход работы и её этапы.</p>
+        intro = f'''        <p>В библиотеке собраны {count} карточек записей LiveJournal по тегам «Теория Плэфира» и «Космологическая модель Первой звезды». Это <strong>рабочие заметки</strong>: краткие содержания, ключевые тезисы, термины, связи с рабочей моделью и открытые вопросы. Карточки расположены в хронологическом порядке — от ранних записей к поздним, чтобы был виден ход работы и её этапы.</p>
         <p>Каждая карточка ведёт к первоисточнику в LiveJournal, к странице записи на сайте, к научной статье и к связанным карточкам. <a href="../vozniknovenie-vselennoy-i-evolyuciya-zvezd.html">Научная статья</a> · <a href="../stati/index.html">Записи LiveJournal</a> · <a href="../index.html">На главную</a>.</p>'''
         toc_label = "Этапы работы"
         archive_prefix = "../stati/"
@@ -573,7 +573,7 @@ def index_page_html(lang, parsed, sorted_items):
         meta_html = f'''            <p><strong>Status:</strong> working notes (not author material) · <strong>Version:</strong> v0.1 · <strong>Date:</strong> 21.12.2026</p>
             <p><strong>Section:</strong> LiveJournal Materials Library · <strong>Cards:</strong> {count} (RU + EN)</p>
             <p><strong>Summary:</strong> LiveJournal entry cards with summaries, links to the working model, and a chronology of stages.</p>'''
-        intro = f'''        <p>The library contains {count} cards for LiveJournal entries tagged “Plefir Theory”. These are <strong>working notes</strong>: summaries, key theses, terms, links to the working model, and open questions. The cards are ordered chronologically, from earlier entries to later ones, so that the progress and stages of the work are visible.</p>
+        intro = f'''        <p>The library contains {count} cards for LiveJournal entries tagged “Plefir Theory” and “The First Star Cosmological Model”. These are <strong>working notes</strong>: summaries, key theses, terms, links to the working model, and open questions. The cards are ordered chronologically, from earlier entries to later ones, so that the progress and stages of the work are visible.</p>
         <p>Each card links to the original LiveJournal entry, the entry page on this website, the scientific article, and related cards. <a href="../origin-of-the-universe-and-stellar-evolution.html">Scientific article</a> · <a href="../articles/index.html">LiveJournal entries</a> · <a href="../index.html">Back to home</a>.</p>'''
         toc_label = "Stages of work"
         archive_prefix = "../articles/"

@@ -101,5 +101,22 @@
       "teoriya-plefira",
       "ai"
     ]
+  },
+  {
+    "id": "kolonizaciya-zemli",
+    "order": 7,
+    "date": "2026-12-27",
+    "version": "v0.1",
+    "title_ru": "Колонизация Земли: рабочая гипотеза",
+    "title_en": "Colonisation of the Earth: A Working Hypothesis",
+    "annotation_ru": "Рабочая гипотеза о колонизации Земли представителями нашей Солнечной системы: сценарий Марс → Земля, неорганические формы как перевозчики генетического материала и следы в истории Земли; статус — обсуждается.",
+    "annotation_en": "A working hypothesis of the colonisation of the Earth by representatives of our Solar System: the Mars → Earth scenario, inorganic forms as carriers of genetic material and traces in the Earth's history; status — under discussion.",
+    "url_ru": "kolonizaciya-zemli.html",
+    "url_en": "colonisation-of-the-earth.html",
+    "status_ru": "Опубликовано",
+    "status_en": "Published",
+    "tags": [
+      "teoriya-plefira"
+    ]
   }
 ]
