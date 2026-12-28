@@ -18,6 +18,7 @@
 - После любых правок канцелярии, лаборатории или сайта запускать одну команду: `python _research/tools/update_all.py` (лаборатория RU/EN → `INDEX.md` → проверки канцелярии и сайта; при необходимости `--library` или `--strict`). Отдельно: `python _research/tools/check_research.py`, `python _research/tools/build_index.py`; поиск: `python _research/tools/search.py "запрос"`. Перед коммитом обе проверки должны проходить без ошибок; installed pre-commit-хук (`python _research/tools/install_hooks.py`) делает это автоматически.
 - Публикация статьи: согласованный текст → `content/ru` и `content/en` → `ru/` и `en/` → карточки на главных, `_research/articles/index.json`, `sitemap.xml` → `check_site.py` → коммит и push в GitHub по распоряжению → запись D-… в `decision-log.md` и `registry.md`.
 - Если `INDEX.md` расходится с исходными файлами — верить исходникам и пересобрать индекс.
+- **Экономия токенов (без ущерба для работы):** в чате отвечать коротко, не пересказывать уже записанное в файлы и давать ссылки на пути вместо цитирования. Большие файлы не читать целиком без необходимости: искать через `search.py` (`--id`, `-n 10`, `--width 80`) и читать выборочно. После правок запускать `python _research/tools/update_all.py` — по умолчанию он выводит компактный итог (полный вывод — `--verbose`); в рутине и хуке использовать `check_research.py --quiet` и `check_site.py --quiet`; длинные списки — только по запросу (`--verbose`).
 
 ## 1. Что это за проект
 

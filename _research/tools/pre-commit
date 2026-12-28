@@ -17,15 +17,15 @@ else
   exit 1
 fi
 
-echo "[pre-commit] check_research.py..."
-"$PY" _research/tools/check_research.py
+echo "[pre-commit] check_research.py --quiet..."
+"$PY" _research/tools/check_research.py --quiet
 if [ $? -ne 0 ]; then
   echo "[pre-commit] Остановлено: ошибки проверки канцелярии (check_research.py)." >&2
   exit 1
 fi
 
-echo "[pre-commit] check_site.py..."
-"$PY" _research/tools/check_site.py
+echo "[pre-commit] check_site.py --quiet..."
+"$PY" _research/tools/check_site.py --quiet
 if [ $? -ne 0 ]; then
   echo "[pre-commit] Остановлено: ошибки проверки сайта (check_site.py)." >&2
   exit 1

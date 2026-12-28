@@ -36,7 +36,7 @@
 python _research/tools/update_all.py
 ```
 
-   Отдельные шаги при необходимости: `python _research/tools/check_research.py`, `python _research/tools/build_index.py`, `python _research/tools/build_lab.py`, `python _research/tools/build_lab_en.py`, `python _research/tools/check_site.py`. Pre-commit-хук (устанавливается `python _research/tools/install_hooks.py`) перед коммитом запускает обе проверки сам.
+   По умолчанию `update_all.py` выводит компактный итог по шагам (`--verbose` — полный вывод). Отдельные шаги при необходимости: `python _research/tools/check_research.py`, `python _research/tools/build_index.py`, `python _research/tools/build_lab.py`, `python _research/tools/build_lab_en.py`, `python _research/tools/check_site.py`. Pre-commit-хук (устанавливается `python _research/tools/install_hooks.py`) перед коммитом запускает обе проверки сам.
 
 4. Поиск по канцелярии и контенту: `python _research/tools/search.py "запрос"`, по записи: `python _research/tools/search.py --id H-038`, по статусу: `python _research/tools/search.py --status "открыт"`.
 5. Коммиты и отправка в GitHub выполняются по поручению автора; секреты и токены в репозиторий не записываются.

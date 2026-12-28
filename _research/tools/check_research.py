@@ -64,6 +64,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description="Проверка целостности канцелярии и парности RU/EN.")
     ap.add_argument("--strict", action="store_true", help="предупреждения считать ошибками (код возврата 1)")
     ap.add_argument("--verbose", action="store_true", help="показывать полные списки")
+    ap.add_argument("--quiet", action="store_true", help="краткий вывод: только итог и ошибки")
     args = ap.parse_args(argv)
 
     errors, warnings, infos = [], [], []
@@ -179,8 +180,8 @@ def main(argv=None):
         err(f"неизвестный ID {rid} (нет в registry.md): {', '.join(files[:3])}")
     orphans = sorted((rid for rid in known if mentions.get(rid, 0) == 0), key=id_key)
     if orphans:
-        shown = orphans if args.verbose else orphans[:25]
-        tail = "" if args.verbose or len(orphans) <= 25 else f"… и ещё {len(orphans) - 25}"
+        shown = orphans if args.verbose else orphans[:10]
+        tail = "" if args.verbose or len(orphans) <= 10 else f"… и ещё {len(orphans) - 10}"
         warn(f"записи без упоминаний вне registry.md ({len(orphans)}): {', '.join(shown)}{tail}")
 
     # --- Ссылки в markdown ---
@@ -266,8 +267,8 @@ def main(argv=None):
     en_reg_ids = {r["cells"][0] for r in en_reg_rows if r["cells"]}
     missing_reg = sorted(set(seen) - en_reg_ids, key=id_key)
     if missing_reg:
-        shown = missing_reg if args.verbose else missing_reg[:15]
-        tail = "" if args.verbose or len(missing_reg) <= 15 else f"… и ещё {len(missing_reg) - 15}"
+        shown = missing_reg if args.verbose else missing_reg[:5]
+        tail = "" if args.verbose or len(missing_reg) <= 5 else f"… и ещё {len(missing_reg) - 5}"
         warn(f"EN-лаборатория: в en/lab/registry.md отсутствует {len(missing_reg)} из {len(seen)} записей RU "
              f"({', '.join(shown)}{tail})")
     extra_reg = sorted(en_reg_ids - set(seen), key=id_key)
@@ -277,23 +278,39 @@ def main(argv=None):
     en_q_ids = {r["cells"][0] for r in en_q_rows if r["cells"]}
     missing_q = sorted(q_ids - en_q_ids, key=id_key)
     if missing_q:
-        shown = missing_q if args.verbose else missing_q[:15]
-        tail = "" if args.verbose or len(missing_q) <= 15 else f"… и ещё {len(missing_q) - 15}"
+        shown = missing_q if args.verbose else missing_q[:5]
+        tail = "" if args.verbose or len(missing_q) <= 5 else f"… и ещё {len(missing_q) - 5}"
         warn(f"EN-лаборатория: в en/lab/questions.md отсутствует {len(missing_q)} из {len(q_ids)} вопросов RU "
              f"({', '.join(shown)}{tail})")
 
     # --- Вывод ---
     pref_counts = {p: sum(1 for rid in seen if rid.startswith(p + "-")) for p in "PHQD"}
+    if args.quiet:
+        if errors:
+            print(f"Канцелярия: ОШИБКИ ({len(errors)}):")
+            for m in errors:
+                print("  - " + m)
+            print(f"Канцелярия: ошибок — {len(errors)}, предупреждений — {len(warnings)}.")
+            return 1
+        print(f"Канцелярия: OK (записей {len(seen)}, предупреждений — {len(warnings)}).")
+        return 1 if (args.strict and warnings) else 0
+
     print("Проверка канцелярии: " + str(ROOT))
     print(f"Реестр (RU): {len(seen)} записей (" + ", ".join(f"{p}: {pref_counts[p]}" for p in "PHQD") + "); "
           f"вопросы (RU): {len(q_ids)}; EN-реестр: {len(en_reg_ids)}; EN-вопросы: {len(en_q_ids)}; "
           f"статей: {len(articles)}; ссылок проверено: {links_checked}")
-    for title, arr in [("ОШИБКИ", errors), ("ПРЕДУПРЕЖДЕНИЯ", warnings), ("ИНФОРМАЦИЯ", infos)]:
-        if arr:
-            print()
-            print(f"{title} ({len(arr)}):")
-            for m in arr:
-                print("  - " + m)
+    blocks = []
+    if errors:
+        blocks.append(("ОШИБКИ", errors))
+    if warnings:
+        blocks.append(("ПРЕДУПРЕЖДЕНИЯ", warnings))
+    if args.verbose and infos:
+        blocks.append(("ИНФОРМАЦИЯ", infos))
+    for title, arr in blocks:
+        print()
+        print(f"{title} ({len(arr)}):")
+        for m in arr:
+            print("  - " + m)
     print()
     if errors:
         print(f"ИТОГ: ошибок — {len(errors)}, предупреждений — {len(warnings)}.")

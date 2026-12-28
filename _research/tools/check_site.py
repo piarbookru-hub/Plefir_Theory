@@ -479,11 +479,21 @@ def check_site(base_url):
 def main():
     parser = argparse.ArgumentParser(description="Проверка технического состояния статического сайта Plefir Theory.")
     parser.add_argument("--base-url", help="базовый URL сайта (по умолчанию берётся из CNAME)")
+    parser.add_argument("--quiet", action="store_true", help="краткий вывод: только итог и ошибки")
     args = parser.parse_args()
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
     base_url = read_base_url(args.base_url)
     errors, stats = check_site(base_url)
+    if args.quiet:
+        if errors:
+            print(f"ОШИБКИ ({len(errors)}):")
+            for error in errors:
+                print(f"  - {error}")
+            print(f"Сайт: ошибок — {len(errors)}.")
+            return 1
+        print(f"Сайт: OK ({stats.get('pages', 0)} страниц, {stats.get('refs', 0)} ссылок).")
+        return 0
     print(f"Корень сайта: {ROOT}")
     print(f"Базовый URL: {base_url or 'не определён'}")
     print(f"Страниц: {stats.get('pages', 0)}; служебных HTML пропущено: {len(stats.get('skipped', []))}")

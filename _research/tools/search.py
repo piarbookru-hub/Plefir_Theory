@@ -80,7 +80,7 @@ def iter_files(args):
             yield p, rel.as_posix()
 
 
-def excerpt(line, terms, width=110):
+def excerpt(line, terms, width=80):
     s = line.strip()
     if not s:
         return ""
@@ -355,7 +355,7 @@ def main(argv=None):
     ap.add_argument("query", nargs="?", default=None, help="поисковый запрос (слова через пробел)")
     ap.add_argument("--id", dest="id", help="показать запись по ID и все ссылки на неё")
     ap.add_argument("--status", help="записи, статус которых содержит подстроку (с --lang en — английская лаборатория)")
-    ap.add_argument("-n", "--limit", type=int, default=40, help="максимум строк/записей в выводе (по умолчанию 40)")
+    ap.add_argument("-n", "--limit", type=int, default=15, help="максимум строк/записей в выводе (по умолчанию 15)")
     ap.add_argument("--exact", action="store_true", help="искать точную фразу")
     ap.add_argument("--any", action="store_true", help="достаточно любого из слов (по умолчанию — все слова)")
     ap.add_argument("--lang", choices=["all", "ru", "en"], default="all", help="язык/каталог: ru, en или все (all)")
@@ -364,7 +364,7 @@ def main(argv=None):
     ap.add_argument("--html", action="store_true", help="дополнительно искать в готовых HTML-страницах ru/ и en/")
     ap.add_argument("--include-index", action="store_true", help="искать также в _research/INDEX.md")
     ap.add_argument("--files", dest="files_only", action="store_true", help="показать только файлы с числом совпадений")
-    ap.add_argument("--width", type=int, default=110, help="ширина фрагмента вокруг совпадения (по умолчанию 110)")
+    ap.add_argument("--width", type=int, default=80, help="ширина фрагмента вокруг совпадения (по умолчанию 80)")
     ap.add_argument("--json", action="store_true", help="вывести результат в JSON")
     args = ap.parse_args(argv)
     if args.id:
