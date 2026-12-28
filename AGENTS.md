@@ -1,5 +1,25 @@
 # AGENTS.md — правила работы над проектом «Теория Плэфира»
 
+## 0. Первичное правило: порядок работы в любом чате
+
+**Память между чатами не сохраняется.** Единственный источник состояния проекта — файлы в `D:\MCP\SITE`. В каждом новом чате сначала прочитать в этом порядке:
+
+1. `AGENTS.md` (этот файл) и `PROJECT-STATE.md` — правила и текущее состояние.
+2. `_research/README.md` и `_research/INDEX.md` — состав канцелярии и мастер-индекс (записи P/H/Q/D, темы, сессии, статьи).
+3. `_research/current-model.md` — что включено в рабочую версию.
+4. `_research/questions.md` — открытые вопросы.
+5. Последний протокол в `_research/sessions/` — по дате в имени файла.
+6. Хвост `_research/decision-log.md` (новые решения D-…) и при необходимости `_research/registry.md` по нужным ID.
+
+**Затем работать так:**
+
+- Мысль автора → сначала в `_research/` (протокол сессии, запись P/H/Q/D, карточка темы); в `content/ru`, `content/en` и `ru/`, `en/` — только по явному распоряжению автора. Чат — мастерская, не источник.
+- Каждая запись имеет ID, статус и дату. Новую запись вносить в `registry.md`; решение D — в `decision-log.md` и в `registry.md`; статусы вопросов сверять между `registry.md` и `questions.md`.
+- Правки канцелярии проверять: `python _research/tools/check_research.py`; после изменений пересобирать индекс: `python _research/tools/build_index.py`. Поиск: `python _research/tools/search.py "запрос"`.
+- Правки лаборатории и сайта: `python _research/tools/build_lab.py` → `python _research/tools/build_lab_en.py` → `python _research/tools/check_site.py`. Перед коммитом `check_site.py` должен проходить без ошибок.
+- Публикация статьи: согласованный текст → `content/ru` и `content/en` → `ru/` и `en/` → карточки на главных, `_research/articles/index.json`, `sitemap.xml` → `check_site.py` → коммит и push в GitHub по распоряжению → запись D-… в `decision-log.md` и `registry.md`.
+- Если `INDEX.md` расходится с исходными файлами — верить исходникам и пересобрать индекс.
+
 ## 1. Что это за проект
 
 Двуязычный сайт и исследовательское рабочее пространство **Plefir Theory / Теория Плэфира**. Автор концепции — С. Н. Якубенко. Рабочий корень — `D:\MCP\SITE`; для файлов внутри него используются MCP-инструменты `site_*`.
