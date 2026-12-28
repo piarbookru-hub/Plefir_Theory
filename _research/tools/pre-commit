@@ -1,0 +1,33 @@
+#!/bin/sh
+# Проверки канцелярии и сайта перед коммитом.
+# Устанавливается: python _research/tools/install_hooks.py
+# Срочный обход: git commit --no-verify
+ROOT=$(git rev-parse --show-toplevel 2>/dev/null)
+if [ -z "$ROOT" ]; then
+  exit 0
+fi
+cd "$ROOT" || exit 1
+
+if command -v python >/dev/null 2>&1; then
+  PY=python
+elif command -v python3 >/dev/null 2>&1; then
+  PY=python3
+else
+  echo "[pre-commit] Python не найден — проверки не выполнены." >&2
+  exit 1
+fi
+
+echo "[pre-commit] check_research.py..."
+"$PY" _research/tools/check_research.py
+if [ $? -ne 0 ]; then
+  echo "[pre-commit] Остановлено: ошибки проверки канцелярии (check_research.py)." >&2
+  exit 1
+fi
+
+echo "[pre-commit] check_site.py..."
+"$PY" _research/tools/check_site.py
+if [ $? -ne 0 ]; then
+  echo "[pre-commit] Остановлено: ошибки проверки сайта (check_site.py)." >&2
+  exit 1
+fi
+exit 0

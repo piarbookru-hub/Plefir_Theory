@@ -15,8 +15,7 @@
 
 - Мысль автора → сначала в `_research/` (протокол сессии, запись P/H/Q/D, карточка темы); в `content/ru`, `content/en` и `ru/`, `en/` — только по явному распоряжению автора. Чат — мастерская, не источник.
 - Каждая запись имеет ID, статус и дату. Новую запись вносить в `registry.md`; решение D — в `decision-log.md` и в `registry.md`; статусы вопросов сверять между `registry.md` и `questions.md`.
-- Правки канцелярии проверять: `python _research/tools/check_research.py`; после изменений пересобирать индекс: `python _research/tools/build_index.py`. Поиск: `python _research/tools/search.py "запрос"`.
-- Правки лаборатории и сайта: `python _research/tools/build_lab.py` → `python _research/tools/build_lab_en.py` → `python _research/tools/check_site.py`. Перед коммитом `check_site.py` должен проходить без ошибок.
+- После любых правок канцелярии, лаборатории или сайта запускать одну команду: `python _research/tools/update_all.py` (лаборатория RU/EN → `INDEX.md` → проверки канцелярии и сайта; при необходимости `--library` или `--strict`). Отдельно: `python _research/tools/check_research.py`, `python _research/tools/build_index.py`; поиск: `python _research/tools/search.py "запрос"`. Перед коммитом обе проверки должны проходить без ошибок; installed pre-commit-хук (`python _research/tools/install_hooks.py`) делает это автоматически.
 - Публикация статьи: согласованный текст → `content/ru` и `content/en` → `ru/` и `en/` → карточки на главных, `_research/articles/index.json`, `sitemap.xml` → `check_site.py` → коммит и push в GitHub по распоряжению → запись D-… в `decision-log.md` и `registry.md`.
 - Если `INDEX.md` расходится с исходными файлами — верить исходникам и пересобрать индекс.
 

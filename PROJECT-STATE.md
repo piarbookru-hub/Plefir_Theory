@@ -23,22 +23,20 @@
 - `_research/notebook.md` — оглавление записной книжки проекта; записи — в отдельных файлах `notebook1.md`, `notebook2.md`, …
 - `_research/library/index.json` и `_research/library/{ru,en}/lj-<ID>.md` — 99 карточек библиотеки LiveJournal; `_research/articles/index.json` — реестр научных статей.
 - `_research/lab/en/` — английские исходники документов лаборатории.
-- `_research/tools/` — генераторы `build_library.py`, `build_lab.py`, `build_lab_en.py`; проверки `check_site.py`, `check_research.py`; поиск `search.py`; сборка индекса `build_index.py`; инструкция — в `_research/tools/README.md`.
+- `_research/tools/` — генераторы `build_library.py`, `build_lab.py`, `build_lab_en.py`; проверки `check_site.py`, `check_research.py`; поиск `search.py`; сборка индекса `build_index.py`; единая команда `update_all.py`; шаблон хука `pre-commit` и установщик `install_hooks.py`; инструкция — в `_research/tools/README.md`.
 - `content/ru/`, `content/en/` — исходники статей; `ru/`, `en/`, `assets/` — публикуемые страницы и общие ресурсы.
 
 ## Как работать
 
 1. Начать с первичного правила `AGENTS.md` §0: прочитать `AGENTS.md`, `PROJECT-STATE.md`, `_research/INDEX.md`, `_research/current-model.md`, `_research/questions.md`, последний протокол в `_research/sessions/` и хвост `_research/decision-log.md`.
 2. Обсуждение и черновики вести в `_research/`; публикуемые тексты и HTML менять только по явному распоряжению автора (стоячее разрешение на техническое сопровождение описано в `AGENTS.md`, раздел 9).
-3. После правок запускать проверки:
+3. После любых правок одна команда (пересобирает лабораторию и индекс, затем проверяет канцелярию и сайт):
 
 ```powershell
-python _research/tools/check_research.py      # целостность канцелярии и парность RU/EN
-python _research/tools/build_index.py         # пересобрать _research/INDEX.md
-python _research/tools/build_lab.py           # лаборатория RU (если менялись её исходники)
-python _research/tools/build_lab_en.py        # лаборатория EN
-python _research/tools/check_site.py          # техническая проверка сайта
+python _research/tools/update_all.py
 ```
+
+   Отдельные шаги при необходимости: `python _research/tools/check_research.py`, `python _research/tools/build_index.py`, `python _research/tools/build_lab.py`, `python _research/tools/build_lab_en.py`, `python _research/tools/check_site.py`. Pre-commit-хук (устанавливается `python _research/tools/install_hooks.py`) перед коммитом запускает обе проверки сам.
 
 4. Поиск по канцелярии и контенту: `python _research/tools/search.py "запрос"`, по записи: `python _research/tools/search.py --id H-038`, по статусу: `python _research/tools/search.py --status "открыт"`.
 5. Коммиты и отправка в GitHub выполняются по поручению автора; секреты и токены в репозиторий не записываются.

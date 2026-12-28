@@ -7,6 +7,7 @@
 Из корня репозитория:
 
 ```powershell
+python _research/tools/update_all.py          # всё сразу: лаборатория → индекс → проверки
 python _research/tools/check_research.py      # целостность канцелярии и парность RU/EN
 python _research/tools/build_index.py         # пересобрать _research/INDEX.md
 python _research/tools/search.py "запрос"     # поиск по канцелярии и контенту
@@ -14,7 +15,10 @@ python _research/tools/build_library.py
 python _research/tools/build_lab.py
 python _research/tools/build_lab_en.py
 python _research/tools/check_site.py
+python _research/tools/install_hooks.py       # установить pre-commit-хук
 ```
+
+`update_all.py` — одна команда для обычной работы: выполняет `build_lab.py` → `build_lab_en.py` → `build_index.py` → `check_research.py` → `check_site.py`, останавливается на первом шаге с ненулевым кодом. Ключи: `--strict` (предупреждения `check_research.py` считать ошибкой), `--library` (заодно `build_library.py`).
 
 Порядок важен для лаборатории: `build_lab.py` создаёт русские страницы, а `build_lab_en.py` — английские и добавляет к русским страницам пары `hreflang` и переключатель EN. `build_library.py` можно запускать независимо. `check_site.py` можно запускать в любой момент; он завершается с кодом 1, если находит ошибки. `check_research.py` тоже возвращает 1 при ошибках (а с `--strict` — и при предупреждениях).
 
@@ -23,6 +27,10 @@ python _research/tools/check_site.py
 - `build_index.py` — собирает `_research/INDEX.md`: состояние, точки входа, все записи P/H/Q/D с краткой сутью, статусом и датой, темы, протоколы сессий, статьи, заметки, библиотеку, корпус и шпаргалку по командам. Индекс не править вручную: правьте исходные файлы и пересоберите.
 - `search.py` — поиск по `_research/`, `content/` и `_corpus/`. По умолчанию ищет все слова в одной строке без учёта регистра и ё/е. Ключи: `--exact` (точная фраза), `--any` (любое слово), `--id H-038` (запись и все ссылки на неё), `--status "открыт"` (записи по подстроке статуса; `--lang en` — английская лаборатория), `--lang ru|en|all`, `--where`, `--html`, `--files`, `--json`, `-n`.
 - `check_research.py` — проверка целостности: дубли ID и формат дат в `registry.md`; совпадение наборов Q и их статусов в `registry.md` и `questions.md`; D-ID из `decision-log.md` должны быть в реестре; неизвестные ID в текстах; записи без упоминаний; битые относительные ссылки в markdown; наличие исходников и страниц для статей из `_research/articles/index.json`; отставание английской лаборатории (предупреждения). Ключи: `--verbose` (полные списки), `--strict` (предупреждения считать ошибками).
+
+## Pre-commit-хук
+
+`pre-commit` — шаблон git-хука: перед каждым коммитом запускает `check_research.py` и `check_site.py` и не даёт закоммитить изменения, если есть ошибки (предупреждения не блокируют). Установка: `python _research/tools/install_hooks.py` (копирует шаблон в `.git/hooks/pre-commit`). Хук не версионируется вместе с `.git`, поэтому после клонирования репозитория его нужно установить заново. Срочный обход: `git commit --no-verify`.
 
 ## Генераторы и проверка сайта
 
