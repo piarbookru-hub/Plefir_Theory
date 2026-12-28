@@ -730,6 +730,12 @@ html:has(#sources:target) .site-menu a[aria-current="page"]:not([href$="#sources
   font-size: .92rem;
 }
 
+.library-callout + .archive-list {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+
 .library-list {
   display: grid;
   grid-template-columns: 1fr;
