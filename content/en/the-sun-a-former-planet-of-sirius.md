@@ -9,7 +9,7 @@
 
 This paper presents an alternative cosmogonic model according to which the Sun did not form as a result of the gravitational collapse of a gas–dust cloud but instead traversed an evolutionary path from a planetary body in the system of Sirius to an independent star with its own planetary system.
 
-The model describes a general mechanism of the cascade formation of planetary systems: the transition of a planetary plasmoid into a stellar regime and the subsequent formation by the star of its own planetary system, using the Sun and Sirius as examples. A kinematic analysis of the radial velocities of the nearest stars relative to Sirius shows predominantly diverging trajectories, which is consistent with the model's predictions. Testable consequences are formulated, and limitations and directions for empirical verification are discussed.
+The model describes a general mechanism of the cascade formation of planetary systems: the transition of a planetary plasmoid into a stellar regime and the subsequent formation by the star of its own planetary system, using the Sun and Sirius as examples. A kinematic analysis of the radial velocities of the nearest stars relative to Sirius shows a predominance of diverging trajectories over approaching ones (6 versus 4; 2 more are uncertain), which is consistent with the model's predictions. Testable consequences are formulated, and limitations and directions for empirical verification are discussed.
 
 ## 1. Introduction
 
@@ -74,11 +74,11 @@ Radial velocity (relative to the Sun): +16.4 km/s (receding).
 Nature of motion relative to Sirius: Recession.  
 Rationale: It moves away from the Sun while Sirius approaches us. The relative radial divergence velocity is ~21.9 km/s.
 
-**5. The Sun — Recession**  
+**5. The Sun — Approach**  
 Distance from Sirius: ~8.71 light-years.  
 Radial velocity (relative to the Sun): 0.00 km/s (reference frame).  
-Nature of motion relative to Sirius: Recession.  
-Rationale: In the reference frame of Sirius, the Sun recedes at a speed equal to the speed at which Sirius approaches us (~5.5 km/s).
+Nature of motion relative to Sirius: Approach.  
+Rationale: The radial velocity of Sirius relative to the Sun is negative (~−5.5 km/s), i.e. Sirius approaches the Sun. Relative motion is symmetric: the Sun approaches Sirius at the same speed of ~5.5 km/s; switching to the reference frame of Sirius does not change the sign of the relative velocity.
 
 **6. GJ 1061 — Recession**  
 Distance from Sirius: ~8.98 light-years.  
@@ -124,15 +124,15 @@ Rationale: The highest radial velocity in the list. Guaranteed radial recession 
 
 ### Brief Summary
 
-- **Recession:** 7 objects (Nos. 1, 4, 5, 6, 7, 8, 12)
+- **Recession:** 6 objects (Nos. 1, 4, 6, 7, 8, 12)
 - **Uncertain:** 2 objects (Nos. 2, 3)
-- **Approach:** 3 objects (Nos. 9, 10, 11)
+- **Approach:** 4 objects (Nos. 5, 9, 10, 11)
 
 **Interpretation:**
 
-- 7 of the 12 stars show guaranteed radial recession from Sirius (WISE 0855−0714, Epsilon Eridani, the Sun, GJ 1061, DX Cancri, Wolf 359, Luyten 726-8).
+- 6 of the 12 stars show guaranteed radial recession from Sirius (WISE 0855−0714, Epsilon Eridani, GJ 1061, DX Cancri, Wolf 359, Luyten 726-8).
 - For 2 objects (Procyon, Luhman 16), the estimate remains uncertain because of the dominance of transverse motion or the absence of a measured radial velocity. The predominance of diverging vectors is consistent with the mechanism of like-charge repulsion.
-- 3 objects (Proxima Centauri, Alpha Centauri A/B) show signs of approach to Sirius. This may indicate local field interactions or membership in parallel formation cascades. In the context of cascade stellar evolution, stars and planets occupy stable positions in space under the action of a balance of field forces, which does not exclude temporary approaches and recessions within the overall dynamics
+- 4 objects (the Sun, Proxima Centauri, Alpha Centauri A/B) show approach to Sirius. This may indicate local field interactions or membership in parallel formation cascades. In the context of cascade stellar evolution, stars and planets occupy stable positions in space under the action of a balance of field forces, which does not exclude temporary approaches and recessions within the overall dynamics
 
 ## 5. Conclusion
 
@@ -140,7 +140,7 @@ The proposed hypothesis does not deny the observational data on which the standa
 
 The paper formulates a hypothesis of the cascade formation of planetary systems: from planetary plasmoids to independent stars that form their own planetary systems through successive budding.
 
-The kinematic analysis of the nearest stars shows predominantly diverging trajectories relative to Sirius, which is qualitatively consistent with the theory's predictions.
+The kinematic analysis of the nearest stars shows a predominance of diverging trajectories over approaching ones (6 versus 4; 2 more are uncertain), which is qualitatively consistent with the theory's predictions.
 
 The hypothesis generates specific testable consequences and invites empirical dialogue. Its further development requires the construction of a mathematical formalism, numerical modeling of cascade branching, and high-precision observational tests.
 
