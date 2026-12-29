@@ -23,5 +23,11 @@
     "label_ru": "Заметки",
     "label_en": "Notes",
     "order": 4
+  },
+  {
+    "id": "socialnye-otnosheniya",
+    "label_ru": "Социальные отношения",
+    "label_en": "Social Relations",
+    "order": 5
   }
 ]
