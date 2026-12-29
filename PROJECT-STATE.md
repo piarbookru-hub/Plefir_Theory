@@ -11,7 +11,7 @@
 ## Что уже опубликовано
 
 - **445 страниц** в `sitemap.xml` (русские и английские), плюс 2 служебных HTML-подтверждения поисковиков, которые в sitemap не входят.
-- Разделы: главные `ru/` и `en/`, научные статьи (10 статей, реестр — `_research/articles/index.json`), заметка «Что игры расскажут ИИ о человеке», архив LiveJournal (`ru/stati/` и `en/articles/`), библиотека карточек (`ru/biblioteka/` и `en/library/`, 99 записей), лаборатория (`ru/laboratoriya/` и `en/lab/`), контакты, политика конфиденциальности.
+- Разделы: главные `ru/` и `en/`, научные статьи (10 статей, реестр — `_research/articles/index.json`), заметка «Что игры расскажут ИИ о человеке», архив LiveJournal (`ru/stati/` и `en/articles/`), библиотека карточек (`ru/biblioteka/` и `en/library/`, 105 записей), лаборатория (`ru/laboratoriya/` и `en/lab/`), контакты, политика конфиденциальности.
 - На всех страницах подключены общие стили, счётчик Яндекс.Метрики и cookie-баннер. Техническая проверка на 29.12.2026: `check_site.py` — 445 страниц, 25 018 внутренних ссылок, ошибок нет.
 - Для научных статей введены теги: справочник `_research/articles/tags.json`; на главных RU/EN теги показываются как навигатор и фильтр.
 
@@ -21,7 +21,7 @@
 - `_research/INDEX.md` — мастер-индекс канцелярии: записи P/H/Q/D, темы, сессии, статьи, библиотека; собирается `python _research/tools/build_index.py`.
 - `_research/current-model.md` — снимок рабочей модели; `registry.md` — реестр P/H/Q/D; `questions.md` — открытые вопросы; `decision-log.md` — журнал решений; `sessions/`, `topics/`, `archive/`, `notes/` — протоколы, карточки тем, отклонённое, заметки.
 - `_research/notebook.md` — оглавление записной книжки проекта; записи — в отдельных файлах `notebook1.md`, `notebook2.md`, …
-- `_research/library/index.json` и `_research/library/{ru,en}/lj-<ID>.md` — 99 карточек библиотеки LiveJournal; `_research/articles/index.json` — реестр научных статей.
+- `_research/library/index.json` и `_research/library/{ru,en}/lj-<ID>.md` — 105 карточек библиотеки LiveJournal; `_research/articles/index.json` — реестр научных статей.
 - `_research/lab/en/` — английские исходники документов лаборатории.
 - `_research/tools/` — генераторы `build_library.py`, `build_lab.py`, `build_lab_en.py`; проверки `check_site.py`, `check_research.py`; поиск `search.py`; сборка индекса `build_index.py`; единая команда `update_all.py`; шаблон хука `pre-commit` и установщик `install_hooks.py`; инструкция — в `_research/tools/README.md`.
 - `content/ru/`, `content/en/` — исходники статей; `ru/`, `en/`, `assets/` — публикуемые страницы и общие ресурсы.
