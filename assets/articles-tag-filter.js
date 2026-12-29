@@ -23,6 +23,6 @@
   });
   cards.forEach(function (card) {
     var tags = (card.getAttribute("data-tags") || "").split(/\s+/).filter(Boolean);
-    card.hidden = active !== "all" && tags.indexOf(active) === -1;
+    card.hidden = active !== "all" && !(tags.length === 1 && tags[0] === active);
   });
 })();
