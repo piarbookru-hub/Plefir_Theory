@@ -1,5 +1,5 @@
 > **Status:** working note · **Version:** v0.1 · **Date:** 26.12.2026  
-> **Section:** Scientific articles and notes — Plefir Theory · **Tags:** Notes
+> **Section:** Scientific articles and notes — Plefir Theory · **Tags:** Thought
 >
 > **Lead:** In the future, artificial intelligence may build a profile of a player from how they behave in games — and it could turn out to be a surprisingly accurate portrait of the person.
 
@@ -13,4 +13,4 @@ Why can this be so telling? In an anonymous game, a person often feels untouchab
 
 This scenario has a flip side, too. Behaviour in a game depends on the rules, the role, the mood and the company; one game situation is not a person's whole life. But for AI it is rich material that can be collected and compared. What exactly AI will do with such profiles of people is not hard to guess. The question remains how fair this is and where the boundaries should lie.
 
-**Tags:** Notes.
+**Tags:** Thought.

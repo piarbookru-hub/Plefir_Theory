@@ -19,9 +19,9 @@
     "order": 3
   },
   {
-    "id": "notes",
-    "label_ru": "Заметки",
-    "label_en": "Notes",
+    "id": "mysl",
+    "label_ru": "Мысль",
+    "label_en": "Thought",
     "order": 4
   },
   {
