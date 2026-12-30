@@ -189,18 +189,12 @@ a:focus-visible {
   color: var(--accent);
 }
 
-.site-menu a[aria-current="page"],
-html:has(#sources:target) .site-menu a[href$="#sources"] {
+.site-menu a[aria-current="page"] {
   background: var(--accent);
   border-color: var(--accent);
   color: var(--surface);
 }
 
-html:has(#sources:target) .site-menu a[aria-current="page"]:not([href$="#sources"]) {
-  background: var(--surface);
-  border-color: var(--line);
-  color: var(--ink);
-}
 
 @media (max-width: 760px) {
   .header-inner {

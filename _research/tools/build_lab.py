@@ -277,7 +277,6 @@ def lab_header():
           <a href="../biblioteka/index.html">Библиотека</a>
           <a href="index.html">Лаборатория</a>
           <a href="../kontakty.html">Контакты</a>
-          <a href="../index.html#sources">Первоисточники</a>
         </nav>
         <nav class="lang-switch" aria-label="Язык">
           <span class="current" aria-current="page">RU</span>

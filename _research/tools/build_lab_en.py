@@ -96,7 +96,6 @@ def header_en(page):
           <a href="../library/index.html">Library</a>
           <a href="index.html">Lab</a>
           <a href="../contacts.html">Contacts</a>
-          <a href="../index.html#sources">Primary sources</a>
         </nav>
         <nav class="lang-switch" aria-label="Language">
           <a href="../../ru/laboratoriya/{ru_page}" lang="ru" hreflang="ru">RU</a>

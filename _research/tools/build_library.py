@@ -287,7 +287,6 @@ def site_header(lang, page_name):
           <a href="index.html">Библиотека</a>
           <a href="../laboratoriya/index.html">Лаборатория</a>
           <a href="../kontakty.html">Контакты</a>
-          <a href="../index.html#sources">Первоисточники</a>
         </nav>
         <nav class="lang-switch" aria-label="Язык">
           <span class="current" aria-current="page">RU</span>
@@ -312,7 +311,6 @@ def site_header(lang, page_name):
           <a href="index.html">Library</a>
           <a href="../lab/index.html">Lab</a>
           <a href="../contacts.html">Contacts</a>
-          <a href="../index.html#sources">Primary sources</a>
         </nav>
         <nav class="lang-switch" aria-label="Language">
           <a href="../../ru/biblioteka/{page_name}" lang="ru" hreflang="ru">RU</a>
