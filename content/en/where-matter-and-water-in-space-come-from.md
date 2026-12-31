@@ -3,7 +3,7 @@
 >
 > **Lead:** According to Plefir Theory (a working hypothesis), all matter in the Universe is born through synthesis.
 
-# Where Matter and Water in Space Come From
+# Where Matter in Space Comes From
 
 According to Plefir Theory (a working hypothesis), all matter in the Universe is born through synthesis. Its source is the Aether: a 0-dimensional medium with zero potential. The synthesis is carried out by plasmoids — active structures that work as “reactors”: they are not raw material but producers of matter. Over time, stars and planets grow from plasmoids.
 
