@@ -10,6 +10,8 @@
   --radius: 16px;
   --max: 1080px;
   --shadow: 0 10px 30px rgba(25, 35, 45, .06);
+  --pinned-surface: #f2ecdf;
+  --pinned-line: #c8bfab;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -23,6 +25,8 @@
     --accent-soft: #172634;
     --warm: #d6ad66;
     --shadow: 0 10px 30px rgba(0, 0, 0, .35);
+    --pinned-surface: #0f151b;
+    --pinned-line: #33414f;
   }
 }
 
@@ -417,6 +421,11 @@ a:focus-visible {
     "tags status";
   column-gap: 2rem;
   align-items: center;
+}
+
+.article-card.is-pinned {
+  background: var(--pinned-surface);
+  border-color: var(--pinned-line);
 }
 
 .article-card h3 {

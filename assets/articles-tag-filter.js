@@ -6,6 +6,9 @@
   var list = cards.length ? cards[0].parentNode : null;
   if (list) {
     cards.sort(function (a, b) {
+      var pinnedA = a.classList.contains("is-pinned") ? 1 : 0;
+      var pinnedB = b.classList.contains("is-pinned") ? 1 : 0;
+      if (pinnedA !== pinnedB) return pinnedB - pinnedA;
       var da = a.getAttribute("data-date") || "";
       var db = b.getAttribute("data-date") || "";
       return db.localeCompare(da);
