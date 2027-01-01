@@ -1,5 +1,5 @@
 > **Status:** working note · **Version:** v1.0 · **Date:** 01.01.2027  
-> **Section:** Scientific articles and notes — Plefir Theory · **Tags:** Thought
+> **Section:** Scientific articles and notes — Plefir Theory · **Tags:** Plefir Theory, AI, Thought, Social Relations
 >
 > **Lead:** What would it be like if our Sun were the first star in the Universe? A popular-science story about the evolution of stellar systems and the colonisation of planets according to Plefir Theory.
 
@@ -55,4 +55,4 @@ Whether there are genuine, not artificial, descendants of the Predecessors on Ea
 
 Soon we will know everything.
 
-**Tags:** Thought.
+**Tags:** Plefir Theory, AI, Thought, Social Relations.
