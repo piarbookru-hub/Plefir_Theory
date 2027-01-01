@@ -2,6 +2,7 @@
   var nav = document.querySelector(".tag-nav");
   if (!nav) return;
   var links = Array.prototype.slice.call(nav.querySelectorAll(".tag-link"));
+  var chipLinks = Array.prototype.slice.call(document.querySelectorAll(".articles-list .tag-chip"));
   var cards = Array.prototype.slice.call(document.querySelectorAll(".article-card"));
   var list = cards.length ? cards[0].parentNode : null;
   if (list) {
@@ -37,20 +38,34 @@
     return active;
   }
 
-  var params = new URLSearchParams(window.location.search);
-  applyTag(params.get("tag") || "all");
+  function tagFromLink(link) {
+    var declared = link.getAttribute("data-tag");
+    if (declared) return declared;
+    var match = (link.getAttribute("href") || "").match(/[?&]tag=([^&#]+)/);
+    return match ? decodeURIComponent(match[1]) : "all";
+  }
 
-  links.forEach(function (link) {
-    link.addEventListener("click", function (event) {
+  function onTagClick(link) {
+    return function (event) {
       if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
-      var tag = applyTag(link.getAttribute("data-tag") || "all");
+      var tag = applyTag(tagFromLink(link));
       if (window.history && window.history.pushState) {
         window.history.pushState({ tag: tag }, "", link.href);
       } else {
         window.location.href = link.href;
       }
-    });
+    };
+  }
+
+  var params = new URLSearchParams(window.location.search);
+  applyTag(params.get("tag") || "all");
+
+  links.forEach(function (link) {
+    link.addEventListener("click", onTagClick(link));
+  });
+  chipLinks.forEach(function (link) {
+    link.addEventListener("click", onTagClick(link));
   });
 
   window.addEventListener("popstate", function () {
